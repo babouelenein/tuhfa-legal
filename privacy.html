@@ -10,57 +10,40 @@
 <main>
 <p class="brand"><a href="./">Tuhfa</a></p>
 <h1>Privacy Policy</h1>
-<p class="meta">Effective 22 November 2026 · Publisher: Baz Abouelenein · Contact: <span class="mail">abouelenein.baz@gmail.com</span></p>
+<p class="meta">Effective 29 December 2026 · Publisher: Baz Abouelenein · Contact: <span class="mail">abouelenein.baz@gmail.com</span></p>
 
-<h2>The short version</h2>
-<p>Tuhfa keeps your records on your phone, in an encrypted database. You can use every free feature, and buy or restore Tuhfa Plus, without an account; an account is needed only for cloud backup. Nothing about your cycle, prayers, fasts or notes is sent to us in a form we can read, unless you write to us and include it yourself. We do not show ads, sell data or track you across apps and websites.</p>
+<h2>In short</h2>
+<p>Tuhfa keeps your records on your phone, in an encrypted database. You need an account only for cloud backup. Nothing about your cycle, prayers, fasts or notes is sent to us in a form we can read, unless you write to us and include it yourself. We do not show ads, sell data or track you across apps and websites. We never collect your name, phone number, contacts, photos or advertising identifier.</p>
 
 <h2>What stays on your phone</h2>
-<p>Your cycle, discharge, postpartum, prayer, fasting and Qada records, your notes, your school and settings, and the prayer location you choose (rounded to about 1 km) are stored in an encrypted database on your phone. The key is kept in the iOS Keychain. Prayer times are calculated on your phone.</p>
+<p>Your records, notes and settings stay in that database, and prayer times are worked out on the phone. The prayer location you choose is stored rounded to about 1 km and leaves your phone only inside your encrypted backup.</p>
+<p>If you allow it, Tuhfa Plus reads your menstrual flow records from Apple Health and never writes to it. That data stays on your phone, is left out of backups and is never used for ads or marketing.</p>
+<p>If you import another period app's export file, Tuhfa reads it on your phone and does not upload it; added periods are backed up like other records.</p>
 
-<h2>What leaves your phone, and only if you choose it</h2>
-<h3>Cloud account (optional)</h3>
-<p>If you sign in with Apple, we receive a sign-in token from Apple that holds an identifier Apple creates for your use of this app. We do not ask Apple for your name or email. Our backend provider, Supabase, creates an account identifier for you.</p>
-<h3>Encrypted backup (Tuhfa Plus)</h3>
-<p>Before a backup leaves your phone, your records are encrypted on the phone with a random key, and that key is locked with a recovery passphrase that only you know. We store the encrypted file and basic details about it (your account identifier, its number, when it was made, its size and checksums). The file also holds your backup key, locked with your passphrase. We cannot read its contents, and we cannot recover it if you lose both your passphrase and your phone.</p>
-<h3>Subscription</h3>
-<p>Purchases are processed by Apple. RevenueCat, our purchase provider, receives your purchase history from Apple, together with your account identifier if you are signed in or a random identifier if you are not, so that the app can tell whether Tuhfa Plus is active. RevenueCat also receives an identifier Apple assigns to this app on your device (the identifier for vendor), your device model, your language settings and your App Store country. We do not receive your payment details.</p>
-<h3>Error reports (off unless you turn them on)</h3>
-<p>When on, the app sends a fixed error code, the app version and the build number to our error-reporting provider, Sentry. Error reports never include cycle data, your account or a device identifier.</p>
-<h3>Analytics (off unless you turn them on)</h3>
-<p>When on, the app sends usage events to our analytics provider, PostHog, under one shared anonymous identifier. Analytics never include cycle data and are not linked to you.</p>
-<h3>Apple Health (Tuhfa Plus, optional)</h3>
-<p>If you allow it, Tuhfa reads your menstrual flow records from Apple Health and adds the ones you choose to your records on your phone. Tuhfa never writes to Apple Health. Data read from Apple Health is never used for advertising or marketing, and it never leaves your phone: it is not included in cloud backups.</p>
-<h3>Location (optional)</h3>
-<p>If you tap "Use current location", your location is used on your phone to calculate prayer times and is stored rounded. It is not sent to us, except inside your encrypted backup.</p>
-<h3>Messages you send us (optional)</h3>
-<p>If you use Report a problem, or write to the support address, your mail app sends us your email address and your message. If you turn on Add my summary, the message also contains today's answer, the reasons for it and your madhhab; the reasons can mention a pregnancy, a birth or a pregnancy loss. Messages arrive in an inbox provided by Google (Gmail).</p>
-<h3>Network connections</h3>
-<p>Each service the app connects to (Supabase and Apple, RevenueCat when you open Tuhfa Plus, are signed in, or have Tuhfa Plus on this device, and Sentry or PostHog only if you turn them on) receives your device's IP address as part of the connection; PostHog is set to discard it and Sentry not to store it. Apart from the identifier for vendor that RevenueCat receives, the app sends no device identifier, and it never sends an advertising identifier.</p>
+<h2>What leaves your phone</h2>
+<h3>Cloud backup (Tuhfa Plus, optional)</h3>
+<p>You sign in with Apple; we do not ask for your name or email. Each backup is encrypted on your phone with a key locked by a passphrase only you know. We store an account identifier, the encrypted file and basic details such as its date and size. We cannot read it, or recover it if you lose your passphrase and your phone.</p>
+<h3>Purchases</h3>
+<p>Apple processes payments; we never see your payment details. Our purchase provider receives your purchase history with an account or random identifier, so the app knows if Tuhfa Plus is active. It also receives the identifier Apple gives this developer's apps on your device, your device model, language and App Store country. While analytics are on, your purchases are filed under that identifier for analytics; turning analytics off does not undo this.</p>
+<h3>Analytics</h3>
+<p>On unless turned off.</p>
+<h3>Error reports</h3>
+<p>Follows the analytics switch.</p>
+<h3>Messages you send us</h3>
+<p>If you write to us, your email address and message reach an inbox run by our email provider. With Add my summary on, it also holds the app version and language, your madhhab and its ruleset, and today's answer with its time and reasons.</p>
+<h3>Who helps us</h3>
+<p>Besides Apple, we use providers for account and backup storage, purchase status, analytics, error reports and the support inbox, some of them in the United States. We require them to protect your data at least as well as this policy does.</p>
 
-<h2>What we never collect</h2>
-<p>Your name, phone number, contacts, photos, precise location or advertising identifier. We do not receive your email address or your records in readable form unless you write to us.</p>
+<h2>How long we keep it</h2>
+<p>Your cloud account and your newest three encrypted backups are kept until you delete them or your account; older backups are deleted automatically. Subscription records hold no health data and are kept only as long as needed to run the service and meet legal duties.</p>
 
-<h2>How long we keep data</h2>
-<p>Your account and your newest three encrypted backups are kept until you delete them or delete your account; when a newer backup is made, older ones beyond the newest three are deleted. Records of account-deletion requests hold no account details and are deleted after 30 days. Records of subscription events contain no health data and are kept only as long as needed to operate the service and meet legal obligations. Our providers keep their own records under their own policies.</p>
-
-<h2>Your choices and rights</h2>
+<h2>Your choices</h2>
 <ul>
-<li>Erase everything on your phone: Settings &gt; Privacy and data &gt; Delete all app data from this device.</li>
-<li>Delete individual backups in Settings &gt; Cloud backup, or your whole cloud account and every backup in Settings &gt; Account. Deleting your account does not cancel an App Store subscription; cancel it in your Apple Account settings.</li>
-<li>Turn error reports and analytics on or off at any time in Settings.</li>
-<li>Share a text summary of today's answer, with the records it used, at any time.</li>
+<li>Turn analytics and error reports off in Settings &gt; Privacy and data.</li>
+<li>Delete a backup in Settings &gt; Cloud backup, or your account and every backup in Settings &gt; Account. Deleting your account does not cancel a subscription; do that in your Apple Account settings.</li>
 </ul>
-<p>Depending on where you live, you may have rights to access, correct, delete or port your data, or to object to processing. Because your records are encrypted on your phone, most of them can only be accessed through the app itself. To make a request, write to <span class="mail">abouelenein.baz@gmail.com</span>.</p>
-
-<h2>Children</h2>
-<p>Tuhfa is not directed to children under 13, and we do not knowingly collect personal information from them.</p>
-
-<h2>Service providers</h2>
-<p>Apple (sign-in, purchases, Apple Health), Supabase (account and encrypted backup storage, United States), RevenueCat (subscription status), Sentry (error reports, opt-in, United States), PostHog (analytics, opt-in, United States) and Google (the support inbox, only for messages you send us).</p>
-
-<h2>Changes</h2>
-<p>We will post changes on this page and update the effective date.</p>
+<p>You may have the right to access, correct, delete or port your data, or to object to its use. To make a request, write to <span class="mail">abouelenein.baz@gmail.com</span>.</p>
+<p>Tuhfa is not meant for children under 13, and we do not knowingly collect their personal information. Changes will be posted here with a new effective date.</p>
 
 <p class="foot"><a href="support.html">Support</a> · <a href="./">Tuhfa</a></p>
 </main>
